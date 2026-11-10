@@ -1,0 +1,1 @@
+When creating text files for this program you can click on the plus icon located on the left side activity bar.
