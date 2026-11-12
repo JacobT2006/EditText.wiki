@@ -6,9 +6,6 @@ Welcome to the EditText knowledge base.
 
 - [Create a note and search its text](How-to-create-new-text-file)
 
-## Screenshots
-
-![EditText main window](https://raw.githubusercontent.com/JacobT2006/EditText/Dev/imageAssetsForGithub/titleImage.png)
 
 Create a note with the plus button in the left activity bar:
 
