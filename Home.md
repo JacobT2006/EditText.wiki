@@ -4,7 +4,7 @@ Welcome to the EditText knowledge base.
 
 ## Getting started
 
-- [How to create a new text file](How-to-create-new-text-file)
+- [Create a note and search its text](How-to-create-new-text-file)
 
 ## Screenshots
 
