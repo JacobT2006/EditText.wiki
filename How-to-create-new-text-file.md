@@ -1,1 +1,3 @@
-When creating text files for this program you can click on the plus icon located on the left side activity bar.
+To create a new text note, click the plus button on the left activity bar. EditText opens an untitled note in the editor.
+
+![The plus button for creating a new text note](https://raw.githubusercontent.com/JacobT2006/EditText/Dev/imageAssetsForGithub/createNewFile.png)
