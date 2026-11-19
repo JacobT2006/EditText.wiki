@@ -1,6 +1,6 @@
 # EditText Wiki
 
-Welcome to the EditText knowledge base.
+Welcome to the EditText knowledge base. This was created as a passion project for specifically Mac users. I had wanted to do notes in my text editor but the native TextEdit didn't let me auto save my notes or do any sort of customization. Therefore, I created this application to fit my idea.
 
 ## Getting started
 
